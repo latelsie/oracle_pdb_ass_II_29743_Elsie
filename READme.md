@@ -105,10 +105,6 @@ After returning to CDB$ROOT, the DROP PLUGGABLE DATABASE command executed succes
 
 Conclusion
 
-The assignment successfully demonstrated understanding of:
-Oracle Multitenant Architecture
-PDB lifecycle management
-User creation and privilege assignment
-Database administration fundamentals
+A temporary Pluggable Database (PDB) was created, opened, verified, closed, and then dropped along with its datafiles. Additionally, Oracle Enterprise Manager was accessed successfully to ensure the database management interface was operational.
 
 I confirm that this assignment was completed individually and all commands were executed by me in my Oracle environment.
