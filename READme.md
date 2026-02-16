@@ -3,7 +3,7 @@ Oracle Pluggable Database Assignment II
 
 Elsie Tona
 29743
-Database Development with PL/SQL Assignement II
+Database Development with PL/SQL Group B
 
 Assignment Overview
 
@@ -28,59 +28,70 @@ Explanation of each task
 Task 1: Create a New Pluggable Database
 
 Created PDB:
-YOURNAME_pdb_STUDENTID
+el_pdb_29743
 
 Steps performed:
-1. Connected as SYSDBA
+1. Connected as SYSDBA:
+Logged into the Container Database with administrative privileges required to create and manage Pluggable Databases.
+
 2. Verified existing PDBs
+Checked the current pluggable databases using SHOW PDBS to confirm the active container and ensure no naming conflicts.
+
 3. Created a new PDB
+Executed the CREATE PLUGGABLE DATABASE command to generate a new isolated database within the container environment.
+
 4. Opened the PDB
-5. Switched session to the PDB
+Used ALTER PLUGGABLE DATABASE OPEN to activate the PDB and make it accessible for operations.
+Switched session to the PDB
+
+5. Changed the current session to the newly created PDB using ALTER SESSION SET CONTAINER in order to perform local operations inside it.
+
 6. Created a new user inside the PDB
+Defined a local application user within the PDB to allow database access and object creation.
+
 7. Granted required privileges
+Assigned appropriate roles (such as CONNECT and RESOURCE) to enable the user to log in and perform basic database operations.
 
 Verification:
-- SHOW PDBS confirmed PDB status as OPEN
-- User verified in DBA_USERS
+SHOW PDBS confirmed PDB status as OPEN
+User verified in DBA_USERS
 
 Screenshots:
-- PDB creation
-- PDB opened
-- User created successfully
+PDB creation
+PDB opened
+User created successfully
 
----
-
-## ✅ Task 2: Create and Delete Temporary PDB
+Task 2: Create and Delete Temporary PDB
 
 Temporary PDB created:
-YOURNAME_to_delete_pdb_STUDENTID
+el_to_delete_pdb_29743
 
-Steps performed:
-1. Created temporary PDB
-2. Opened and verified it
-3. Closed the PDB
-4. Dropped the PDB including datafiles
+1. Created a temporary PDB – Initialized a new pluggable database (PDB) for testing purposes.
+
+2. Opened and verified the PDB – Opened the PDB and ensured it was accessible and functioning correctly.
+
+4. Closed the PDB – Safely closed the PDB after verification.
+
+5. Dropped the PDB including datafiles – Removed the PDB along with all associated datafiles to clean up resources.
 
 Verification:
-- SHOW PDBS confirms deletion
+SHOW PDBS confirms deletion
 
 Screenshots:
-- Temporary PDB creation
-- Confirmation of deletion
-
----
+Temporary PDB creation
+Confirmation of deletion
 
 Task 3: Oracle Enterprise Manager (OEM)
-Oracle Enterprise Manager was accessed successfully.
+
+Oracle Enterprise Manager (OEM) was accessed successfully, confirming that the web-based interface for managing and monitoring Oracle databases is operational and responsive. This allows for administration tasks, performance monitoring, and database management to be performed efficiently. by logging with in this site used: https://localhost:5500/em/
 
 Verified:
-- Database instance
-- Created PDB
-- System dashboard
+Database instance
+Created PDB
+System dashboard
 
-Screenshot included showing OEM dashboard.
-
----
+Screenshot included showing OEM dashboard:
+screenshot of the OEM dashboard.png
 
 Challenges Faced
 
@@ -92,14 +103,12 @@ ALTER SESSION SET CONTAINER = CDB$ROOT;
 After returning to CDB$ROOT, the DROP PLUGGABLE DATABASE command executed successfully.
 
 
- Conclusion
+Conclusion
 
 The assignment successfully demonstrated understanding of:
-- Oracle Multitenant Architecture
-- PDB lifecycle management
-- User creation and privilege assignment
-- Database administration fundamentals
-
-
+Oracle Multitenant Architecture
+PDB lifecycle management
+User creation and privilege assignment
+Database administration fundamentals
 
 I confirm that this assignment was completed individually and all commands were executed by me in my Oracle environment.
